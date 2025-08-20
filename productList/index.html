@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+           <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    
+
+    <title>Product-List</title>
+</head>
+<body>
+     <nav class="w-full shadow-md bg-gray-800 mb-8">
+
+        <ul class="flex flex-row flex-wrap gap-4 bg-gray-800 text-white p-4 justify-between items-center">
+            <li><a href="/" class="hover:underline">Home</a></li>
+            <li><a href="/div/" class="hover:underline">Paragragh Div</a></li>
+            <li><a href="/bg-color/" class="hover:underline ">Color Input</a></li>
+            <li><a href="/carousal/" class="hover:underline">Image slider</a></li>
+            <li><a href="/calculator/" class="hover:underline ">Calculator</a></li>
+            <li><a href="/digiclock/" class="hover:underline ">DigitalClock</a></li>
+            <li><a href="/timer/" class="hover:underline">Timer app</a></li>
+            <li><a href="/reg/" class="hover:underline">Registration Form</a></li>
+            <li><a href="/trafficLight/" class="hover:underline ">Traffic Light Simulator</a></li>
+            <li><a href="/productList/" class="hover:underline  text-yellow-400 font-semibold">Product List</a></li>
+            <li><a href="/todoList/" class="hover:underline">Todo List</a></li>
+        </ul>
+    </nav>
+
+
+    
+<button id="fetchBtn" class="bg-gray-500 h-10 w-80 m-10 rounded-md">Fetch Products</button>
+<div name="product-list" id="productList" class="flex flex-wrap gap-[20px] mt-[16px]">
+<div name="product-card" id="templateCard" class="m-4 p-4 w-[250px] border-2 border-gray-700 rounded-lg bg-gray-100 hover:bg-pink-200 display-none ">
+<img src="" alt="" class="w-full h-[200px] border-1 border-black object-cover">
+     <h3 class="text-lg font-bold mt-2" id="product-title"></h3>
+     <p class="text-gray-700 text-sm" id="product-price"></p>
+     <p class="text-gray-600 text-sm" id="product-desc"></p>
+     <button class="bg-blue-500 text-white px-4 py-2 mt-2">Add to cart</button>
+
+      </div>
+    <script src="app.js"></script>
+</body>
+</html>

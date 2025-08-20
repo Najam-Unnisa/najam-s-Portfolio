@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Todo List</title>
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col">
+
+        <nav class="w-full shadow-md bg-gray-800 mb-8">
+
+        <ul class="flex flex-row flex-wrap gap-4 bg-gray-800 text-white p-4 justify-between items-center">
+            <li><a href="/" class="hover:underline">Home</a></li>
+            <li><a href="/div/" class="hover:underline">Paragragh Div</a></li>
+            <li><a href="/bg-color/" class="hover:underline ">Color Input</a></li>
+            <li><a href="/carousal/" class="hover:underline">Image slider</a></li>
+            <li><a href="/calculator/" class="hover:underline ">Calculator</a></li>
+            <li><a href="/digiclock/" class="hover:underline ">DigitalClock</a></li>
+            <li><a href="/timer/" class="hover:underline">Timer app</a></li>
+            <li><a href="/reg/" class="hover:underline">Registration Form</a></li>
+            <li><a href="/trafficLight/" class="hover:underline  ">Traffic Light Simulator</a></li>
+            <li><a href="/productList/" class="hover:underline">Product List</a></li>
+            <li><a href="/todoList/" class="hover:underline text-yellow-400 font-semibold">Todo List</a></li>
+        </ul>
+    </nav>
+      <main class="flex-grow max-w-3xl w-full mx-auto px-4 py-8">
+    <section id="todo" class="bg-white rounded-xl shadow-md p-6">
+      <h2 class="text-2xl font-bold text-gray-800 mb-6 select-none">Todo List</h2>
+
+      <div class="flex gap-4 mb-6">
+        <input
+          type="text"
+          id="todo-input"
+          placeholder="Add a new todo"
+          class="flex-grow p-3 rounded border border-gray-300 text-gray-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition"
+        />
+        <button
+          id="add"
+          class="bg-red-500 hover:bg-red-600 text-white px-6 rounded-lg shadow-md font-semibold transition"
+        >
+          Add
+        </button>
+      </div>
+
+      <ul id="items" class="divide-y divide-gray-200">
+        <!-- Todo items get appended here -->
+      </ul>
+    </section>
+  </main>
+
+  <script src="app.js">
+    
+  </script>
+
+</body>
+</html>

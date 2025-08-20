@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <style>
+    .gallery-frame {
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+      border: 8px solid #fff;
+      border-radius: 14px;
+      transition: box-shadow 0.5s, border-color 0.3s;
+      background: rgba(255,255,255,0.95);
+    }
+    .gallery-frame:hover {
+      box-shadow: 0 16px 40px 0 rgba(31, 38, 135, 0.24);
+      border-color: #facc15;
+    }
+       .carousel-thumb {
+      opacity: 0.6;
+      border: 2px solid transparent;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: opacity 0.3s, border-color 0.3s;
+    }
+    .carousel-thumb.active {
+      opacity: 1;
+      border-color: #fde047;
+      box-shadow: 0 2px 10px 0 rgba(0,0,0,0.15);
+    }
+  </style>
+
+    <title>Image Carousal</title>
+</head>
+<body>
+        <nav>
+ <ul class="flex flex-row flex-wrap gap-4 bg-gray-800 text-white p-4 justify-between items-center">
+      <li><a href="/" class="hover:underline">Home</a></li>
+      <li><a href="/div/" class="hover:underline">Paragragh Div</a></li>
+      <li><a href="/bg-color/" class="hover:underline">Color Input</a></li>
+      <li><a href="/carousal/" class="hover:underline text-yellow-400 font-semibold">Image slider</a></li>
+      <li><a href="/calculator/" class="hover:underline">Calculator</a></li>
+      <li><a href="/digiclock/" class="hover:underline">DigitalClock</a></li>
+      <li><a href="/timer/" class="hover:underline">Timer app</a></li>
+      <li><a href="/reg/" class="hover:underline">Registration Form</a></li>
+      <li><a href="/trafficLight/" class="hover:underline">Traffic Light Simulator</a></li>
+      <li><a href="/productList/" class="hover:underline">Product List</a></li>
+      <li><a href="/todoList/" class="hover:underline">Todo List</a></li>
+    </ul>
+        </nav>
+<main class="flex flex-col items-center justify-center pt-12 gap-8">
+    <div 
+      class="gallery-frame w-[520px] h-[350px] flex items-center justify-center relative transition-all"
+      id="carouselContainer"
+    >
+      <img id="image"
+        class="w-[500px] h-[300px] object-contain rounded"
+        style="display: block;"
+        src=""
+        alt=""
+      >
+      <span id="carouselCaption" class="absolute left-4 bottom-4 text-lg font-semibold bg-white/80 px-3 py-1 rounded text-gray-900 shadow"> </span>
+    </div>
+       <div class="flex flex-row gap-8 items-center mt-2">
+      <button id="prev" class="bg-gray-700 text-white px-5 py-2 rounded hover:bg-gray-900 shadow">Previous</button>
+      <button id="next" class="bg-gray-700 text-white px-5 py-2 rounded hover:bg-gray-900 shadow">Next</button>
+    </div>
+    <div class="flex gap-3 mt-6" id="thumbnails"></div>
+  </main>
+  
+    <script src="app.js"></script>
+    
+</body>
+</html>

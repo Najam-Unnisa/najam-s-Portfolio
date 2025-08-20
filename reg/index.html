@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Register Form</title>
+
+</head>
+
+
+<body class="bg-gray-300">
+    <nav class="w-full shadow-md bg-gray-800 mb-8">
+
+        <ul class="flex flex-row flex-wrap gap-4 bg-gray-800 text-white p-4 justify-between items-center">
+            <li><a href="/" class="hover:underline">Home</a></li>
+            <li><a href="/div/" class="hover:underline">Paragragh Div</a></li>
+            <li><a href="/bg-color/" class="hover:underline ">Color Input</a></li>
+            <li><a href="/carousal/" class="hover:underline">Image slider</a></li>
+            <li><a href="/calculator/" class="hover:underline ">Calculator</a></li>
+            <li><a href="/digiclock/" class="hover:underline ">DigitalClock</a></li>
+            <li><a href="/timer/" class="hover:underline">Timer app</a></li>
+            <li><a href="/reg/" class="hover:underline text-yellow-400 font-semibold">Registration Form</a></li>
+            <li><a href="/trafficLight/" class="hover:underline">Traffic Light Simulator</a></li>
+            <li><a href="/productList/" class="hover:underline">Product List</a></li>
+            <li><a href="/todoList/" class="hover:underline">Todo List</a></li>
+        </ul>
+    </nav>
+    
+
+    <div class="container mx-auto p-6 mx-auto max-w-md bg-gray-100 rounded-lg shadow-lg">
+        <h1 class="text-2xl font-bold mb-4">Register Form</h1>
+        <div class="form-container" >
+            <form id="register-form" class="bg-white p-6 w-100 rounded-lg shadow-md space-y-4">
+                <label for="user-name">User Name</label>
+                <input type="text" id="user-name" placeholder="Enter your name" class="w-full p-3 bg-gray-100 rounded border border-gray-300 focus:outline-none" required>
+
+                <label for="user-email">Email</label>
+                <input type="email" id="user-email" placeholder="Enter your email" class="w-full p-3 bg-gray-100 rounded border border-gray-300 focus:outline-none" required>
+
+                <label for="password">Password</label>
+                <div class="flex items-center relative">
+                    <input type="password" id="password" class="w-full p-3 bg-gray-100 rounded border border-gray-300 focus:outline-none">
+                    <i class="fa-solid fa-eye-slash" id="hide" ></i>
+                    <i class="fa-solid fa-eye" id="view"></i>
+                </div>
+
+                <label for="confirm-password">Confirm Password</label>
+                <div class="flex items-center relative">
+                    <input type="password" id="confirm-password" class="w-full p-3 bg-gray-100 rounded border border-gray-300 focus:outline-none">
+                    <i class="fa-solid fa-eye-slash" id="hide2"></i>
+                    <i class="fa-solid fa-eye" id="view2"></i>
+                </div>
+
+                <div class="captcha">
+                    <span id="captcha-text" class="w-full p-3 bg-gray-100 rounded border border-gray-300 focus:outline-none"></span>
+                    <button type="button" id="refresh-captcha"><i class="fa-solid fa-arrows-rotate"></i></button>
+                </div>
+
+                <input type="text" id="captcha" placeholder="Enter Captcha" class="w-full p-3 bg-gray-100 rounded border border-gray-300 focus:outline-none" required>
+                <p id="captcha-match-msg"></p>
+
+                <button id="register" disabled class="w-full bg-gray-600 hover:bg-gray-700 text-white p-3 rounded ">Register</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

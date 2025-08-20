@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        /* Optional: Import a digital-style font from Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+        #clock {
+            font-family: 'Orbitron', monospace;
+            letter-spacing: 0.15em;
+            text-shadow:
+                0 0 5px #0ff,
+                0 0 10px #0ff,
+                0 0 20px #0ff,
+                0 0 40px #0ff,
+                0 0 80px #0ff;
+            animation: pulseGlow 2.5s infinite;
+        }
+
+        @keyframes pulseGlow {
+
+            0%,
+            100% {
+                text-shadow:
+                    0 0 5px #0ff,
+                    0 0 10px #0ff,
+                    0 0 20px #0ff,
+                    0 0 40px #0ff,
+                    0 0 80px #0ff;
+            }
+
+            50% {
+                text-shadow:
+                    0 0 8px #0ff,
+                    0 0 16px #0ff,
+                    0 0 32px #0ff,
+                    0 0 64px #0ff,
+                    0 0 128px #0ff;
+            }
+        }
+    </style>
+
+    <title>Digital Clock</title>
+</head>
+
+
+<body class="bg-gradient-to-tr from-gray-900 via-gray-800 to-gray-900 min-h-screen flex flex-col">
+    <nav class="w-full shadow-md bg-gray-800 mb-8">
+
+        <ul class="flex flex-row flex-wrap gap-4 bg-gray-800 text-white p-4 justify-between items-center">
+            <li><a href="/" class="hover:underline">Home</a></li>
+            <li><a href="/div/" class="hover:underline">Paragragh Div</a></li>
+            <li><a href="/bg-color/" class="hover:underline ">Color Input</a></li>
+            <li><a href="/carousal/" class="hover:underline">Image slider</a></li>
+            <li><a href="/calculator/" class="hover:underline ">Calculator</a></li>
+            <li><a href="/digiclock/" class="hover:underline text-yellow-400 font-semibold">DigitalClock</a></li>
+            <li><a href="/timer/" class="hover:underline">Timer app</a></li>
+            <li><a href="/reg/" class="hover:underline">Registration Form</a></li>
+            <li><a href="/trafficLight/" class="hover:underline">Traffic Light Simulator</a></li>
+            <li><a href="/productList/" class="hover:underline">Product List</a></li>
+            <li><a href="/todoList/" class="hover:underline">Todo List</a></li>
+        </ul>
+    </nav>
+    <main
+        class="flex-grow flex flex-col items-center justify-center bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 p-12 rounded-3xl max-w-lg mx-auto shadow-2xl">
+
+        <h1 class="text-6xl text-cyan-400 font-orbitron tracking-wide mb-12 select-none">Current Time</h1>
+
+        <div id="clock"
+            class="bg-black bg-opacity-70 rounded-3xl p-12 text-cyan-400 text-4xl sm:text-4xl font-bold w-full text-center select-none max-w-lg shadow-lg"
+            aria-live="polite" role="timer">
+            <!-- Time will appear here -->
+        </div>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

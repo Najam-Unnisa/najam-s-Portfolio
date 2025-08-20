@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Timer App</title>
+ <style>
+    /* Soft pulsing shadow animation to draw gentle focus */
+    @keyframes subtlePulse {
+      0%, 100% {
+        box-shadow: 0 0 12px rgba(107, 114, 128, 0.3);
+      }
+      50% {
+        box-shadow: 0 0 20px rgba(107, 114, 128, 0.45);
+      }
+    }
+
+    #timer {
+      animation: subtlePulse 3s ease-in-out infinite;
+    }
+  </style>
+</head>
+
+
+<body class="bg-gradient-to-tr from-gray-900 via-gray-800 to-gray-900 min-h-screen flex flex-col">
+    <nav class="w-full shadow-md bg-gray-800 mb-8">
+
+        <ul class="flex flex-row flex-wrap gap-4 bg-gray-800 text-white p-4 justify-between items-center">
+            <li><a href="/" class="hover:underline">Home</a></li>
+            <li><a href="/div/" class="hover:underline">Paragragh Div</a></li>
+            <li><a href="/bg-color/" class="hover:underline ">Color Input</a></li>
+            <li><a href="/carousal/" class="hover:underline">Image slider</a></li>
+            <li><a href="/calculator/" class="hover:underline ">Calculator</a></li>
+            <li><a href="/digiclock/" class="hover:underline text-yellow-400 font-semibold">DigitalClock</a></li>
+            <li><a href="/timer/" class="hover:underline">Timer app</a></li>
+            <li><a href="/reg/" class="hover:underline">Registration Form</a></li>
+            <li><a href="/trafficLight/" class="hover:underline">Traffic Light Simulator</a></li>
+            <li><a href="/productList/" class="hover:underline">Product List</a></li>
+            <li><a href="/todoList/" class="hover:underline">Todo List</a></li>
+        </ul>
+    </nav>
+   <!-- Timer Container -->
+  <main class="flex flex-col items-center justify-center flex-grow py-24 px-6 w-full max-w-sm mx-auto">
+    <div class="bg-white rounded-3xl shadow-md w-80 h-60 flex flex-col items-center justify-center gap-5 p-8">
+      <h1 class="text-lg font-semibold text-gray-700 select-none tracking-wide">Timer</h1>
+      <h2 id="timer" class="text-6xl font-mono font-extrabold text-gray-800 select-none tabular-nums">00:00</h2>
+
+      <!-- Controls -->
+      <div class="flex gap-4 mt-6">
+        <button id="startBtn"
+          class="bg-gray-200 hover:bg-gray-300 text-gray-900 rounded-xl px-6 py-2 font-semibold shadow-sm transition focus:outline-none focus:ring-2 focus:ring-gray-400">
+          Start
+        </button>
+        <button id="pauseBtn"
+          class="bg-gray-200 hover:bg-gray-300 text-gray-900 rounded-xl px-6 py-2 font-semibold shadow-sm transition focus:outline-none focus:ring-2 focus:ring-gray-400">
+          Pause
+        </button>
+        <button id="resetBtn"
+          class="bg-gray-200 hover:bg-gray-300 text-gray-900 rounded-xl px-6 py-2 font-semibold shadow-sm transition focus:outline-none focus:ring-2 focus:ring-gray-400">
+          Reset
+        </button>
+      </div>
+    </div>
+  </main>
+<script src="app.js"></script>
+</body>
+</html>

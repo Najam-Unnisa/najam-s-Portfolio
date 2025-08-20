@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Calculator</title>
+</head>
+
+<body class="bg-gradient-to-tr from-blue-50 to-white min-h-screen flex flex-col items-center">
+
+    <nav class="w-full shadow-md bg-gray-800 mb-8">
+
+        <ul class="flex flex-row flex-wrap gap-4 bg-gray-800 text-white p-4 justify-between items-center">
+            <li><a href="/" class="hover:underline">Home</a></li>
+            <li><a href="/div/" class="hover:underline">Paragragh Div</a></li>
+            <li><a href="/bg-color/" class="hover:underline ">Color Input</a></li>
+            <li><a href="/carousal/" class="hover:underline">Image slider</a></li>
+            <li><a href="/calculator/" class="hover:underline text-yellow-400 font-semibold">Calculator</a></li>
+            <li><a href="/digiclock/" class="hover:underline">DigitalClock</a></li>
+            <li><a href="/timer/" class="hover:underline">Timer app</a></li>
+            <li><a href="/reg/" class="hover:underline">Registration Form</a></li>
+            <li><a href="/trafficLight/" class="hover:underline">Traffic Light Simulator</a></li>
+            <li><a href="/productList/" class="hover:underline">Product List</a></li>
+            <li><a href="/todoList/" class="hover:underline">Todo List</a></li>
+        </ul>
+    </nav>
+
+    <div class="w-full max-w-md bg-white rounded-3xl shadow-lg p-8">
+        <input type="text" name="txt" id="display" placeholder="0" disabled
+            class="w-full text-right text-4xl font-mono p-4 rounded-xl border-2 border-gray-300 mb-6 focus:outline-none bg-gray-50 text-gray-900" />
+
+
+        <div id="buttons" class="grid grid-cols-4 gap-4">
+            <button onclick="clearOperator()"
+                class="bg-red-400 hover:bg-red-500 text-white rounded-full shadow-md transition p-5 text-xl font-semibold">
+                C
+            </button>
+
+            <button onclick="appendOperation('/')"
+                class="bg-yellow-400 hover:bg-yellow-500 text-white rounded-full shadow-md transition p-5 text-xl font-semibold">
+                /
+            </button>
+
+            <button onclick="appendOperation('*')"
+                class="bg-yellow-400 hover:bg-yellow-500 text-white rounded-full shadow-md transition p-5 text-xl font-semibold">
+                *
+            </button>
+
+            <button onclick="appendOperation('-')"
+                class="bg-yellow-400 hover:bg-yellow-500 text-white rounded-full shadow-md transition p-5 text-xl font-semibold">
+                -
+            </button>
+
+            <button onclick="appendNumber('7')"
+                class="bg-gray-100 hover:bg-gray-200 rounded-full shadow-md transition p-5 text-xl font-semibold text-gray-700">
+                7
+            </button>
+
+            <button onclick="appendNumber('8')"
+                class="bg-gray-100 hover:bg-gray-200 rounded-full shadow-md transition p-5 text-xl font-semibold text-gray-700">
+                8
+            </button>
+
+            <button onclick="appendNumber('9')"
+                class="bg-gray-100 hover:bg-gray-200 rounded-full shadow-md transition p-5 text-xl font-semibold text-gray-700">
+                9
+            </button>
+
+            <button onclick="appendOperation('+')"
+                class="bg-yellow-400 hover:bg-yellow-500 text-white rounded-full shadow-md transition p-5 text-xl font-semibold">
+                +
+            </button>
+
+            <button onclick="appendNumber('4')"
+                class="bg-gray-100 hover:bg-gray-200 rounded-full shadow-md transition p-5 text-xl font-semibold text-gray-700">
+                4
+            </button>
+
+            <button onclick="appendNumber('5')"
+                class="bg-gray-100 hover:bg-gray-200 rounded-full shadow-md transition p-5 text-xl font-semibold text-gray-700">
+                5
+            </button>
+
+            <button onclick="appendNumber('6')"
+                class="bg-gray-100 hover:bg-gray-200 rounded-full shadow-md transition p-5 text-xl font-semibold text-gray-700">
+                6
+            </button>
+
+            <button onclick="calculate()"
+                class="bg-green-500 hover:bg-green-600 text-white rounded-full shadow-md transition p-5 text-xl font-semibold">
+                =
+            </button>
+
+            <button onclick="appendNumber('1')"
+                class="bg-gray-100 hover:bg-gray-200 rounded-full shadow-md transition p-5 text-xl font-semibold text-gray-700">
+                1
+            </button>
+
+            <button onclick="appendNumber('2')"
+                class="bg-gray-100 hover:bg-gray-200 rounded-full shadow-md transition p-5 text-xl font-semibold text-gray-700">
+                2
+            </button>
+
+            <button onclick="appendNumber('3')"
+                class="bg-gray-100 hover:bg-gray-200 rounded-full shadow-md transition p-5 text-xl font-semibold text-gray-700">
+                3
+            </button>
+
+             <button onclick="appendNumber('0')"
+                class="bg-gray-100 hover:bg-gray-200 rounded-full shadow-md transition p-5 text-xl font-semibold text-gray-700">
+                0   
+            </button>
+          
+            </button>
+        </div>
+    </div>
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
